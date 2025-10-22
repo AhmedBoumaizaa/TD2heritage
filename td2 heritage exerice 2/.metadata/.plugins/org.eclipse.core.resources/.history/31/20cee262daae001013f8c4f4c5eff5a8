@@ -1,0 +1,29 @@
+package exerice2;
+
+
+public class Paie {
+    public static void main(String[] args) {
+        Employe[] employes = new Employe[5];
+
+        // Employé créé avec juste nom puis setInfosSalaire
+        employes[0] = new EmployeOrdinaire("Mohamed");
+        employes[0].setInfosSalaire(20, 45); // tarif 20, 45 heures (avec sup)
+
+        // Employé créé avec constructeur complet
+        employes[1] = new EmployeResponsable("Fatima", 25, 50);
+
+        // Employé créé avec constructeur complet
+        employes[2] = new Commercial("Ali", 500, 30000);
+
+        // Employé créé avec constructeur complet
+        employes[3] = new Commercial("Sofia", 400, 25000);
+
+        // Employé créé avec constructeur complet
+        employes[4] = new Commercial("Youssef", 450, 40000);
+
+        // Affichage des salaires
+        for (Employe e : employes) {
+            System.out.println(e.getNom() + " gagne " + e.getSalaireHebdo() + " D");
+        }
+    }
+}

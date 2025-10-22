@@ -1,0 +1,29 @@
+package exerice2;
+
+public class Commercial extends Employe {
+    private double fixe;
+    private double chiffreAffaire;
+
+    public Commercial(String nom) {
+        super(nom);
+    }
+
+    public Commercial(String nom, double fixe, double chiffreAffaire) {
+        super(nom);
+        this.fixe = fixe;
+        this.chiffreAffaire = chiffreAffaire;
+    }
+
+    @Override
+    public void setInfosSalaire(double... infos) {
+        if (infos.length >= 2) {
+            this.fixe = infos[0];
+            this.chiffreAffaire = infos[1];
+        }
+    }
+
+    @Override
+    public double getSalaireHebdo() {
+        return fixe + 0.01 * chiffreAffaire;
+    }
+}

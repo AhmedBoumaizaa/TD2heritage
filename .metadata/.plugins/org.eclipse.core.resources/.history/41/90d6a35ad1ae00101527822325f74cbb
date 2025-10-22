@@ -1,0 +1,21 @@
+package heritage;
+
+public class Application {
+    public static void main(String[] args) {
+        // Création des fichiers
+        Fichier f1 = new Fichier("examen", "doc", "C:\\word", 2);
+        Fichier f2 = new Fichier("bulletin", "xls", "C:\\excel", 1);
+        Fichier f3 = new Fichier("nature", "gif", "C:", 25);
+
+        // Création du disque dur
+        DisqueDur disque = new DisqueDur("C:", 0.9375, 16, 1024, 520);
+
+        // Ajout des fichiers
+        disque.ajouterFichier(f1);
+        disque.ajouterFichier(f2);
+        disque.ajouterFichier(f3);
+
+        // Recherche des fichiers avec l'extension "doc"
+        disque.explorerExtension("doc");
+    }
+}
